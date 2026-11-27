@@ -17,19 +17,15 @@ Apresentar uma seleção de jogos e breves argumentos sobre seu impacto, qualida
 
 ## Tecnologias
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
-- LocalStorage e SessionStorage para persistência local da votação.
+- Salvamento local da votação.
 
 ## Observações sobre a votação
 
 A votação é demonstrativa e armazenada no navegador. Os dados não representam uma pesquisa pública centralizada e podem variar entre dispositivos e navegadores. Os votos iniciais configurados no código não devem ser interpretados como resultados oficiais.
 
-## Acesso
-
-[Repositório](https://github.com/matheusmoura198/awarded-games)
-
 ## Status
 
-Projeto de aprendizado e experimentação com interface, manipulação do DOM, filtros e armazenamento local.
+Projeto de aprendizado e experimentação com interface.
